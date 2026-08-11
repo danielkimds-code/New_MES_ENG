@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 환경 변수 / 비밀정보 (절대 커밋 금지)
+.env
+.env.local
+
+# 런타임 데이터 (원문/번역 결과는 로컬에만 보관)
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+data/*.csv
+data/*.xlsx
+data/checkpoints.json
+logs/*.log
+logs/*.log.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
